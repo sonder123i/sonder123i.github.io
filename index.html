@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>sonder123i · 在维护的公开项目</title>
-<meta name="description" content="sonder123i 的公开项目索引：卡皮巴拉教务助手（Android 选课抢课、课表与成绩），钥湾 Keyhaven（Windows 本地 AI 代理网关）。">
-<meta name="theme-color" content="#06080F">
+<title>sonder123i · 个人主页与公开项目</title>
+<meta name="description" content="sonder123i 的 Android 和 Windows 工具集，收录微光下载器、云迹、卡皮巴拉教务助手和钥湾的下载入口与源码。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="sonder123i">
-<meta property="og:description" content="公开项目索引。详情都在各自的项目页，这里只做入口。">
-<meta property="og:image" content="assets/icon-96.png">
-<link rel="icon" href="assets/icon-96.png">
+<meta property="og:title" content="sonder123i · 个人主页与公开项目">
+<meta property="og:description" content="从下载管理到校园选课，看看我在 Android 和 Windows 上做的工具。">
+<meta property="og:image" content="https://sonder123i.github.io/assets/avatar.jpg">
+<link rel="icon" href="assets/avatar.jpg">
 <style>
 :root{
   --bg:#06080F;
@@ -136,74 +135,45 @@ html:not([data-theme="light"]) .i-moon{display:none}
 html[data-theme="light"] .i-sun{display:none}
 html[data-theme="light"] .i-moon{display:block}
 
-/* ---------- buttons ---------- */
-.btn{
-  display:inline-flex;align-items:center;gap:9px;justify-content:center;
-  text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.01em;
-  padding:12px 22px;border-radius:14px;border:1px solid transparent;cursor:pointer;
-  transition:transform var(--dur-fast-02) var(--ease-spring),
-             box-shadow var(--dur-moderate-01) var(--ease-standard),
-             border-color var(--dur-fast-02) var(--ease-standard);
-  will-change:transform;
-}
-.btn svg{width:16px;height:16px;flex:0 0 auto}
-.btn-primary{background:linear-gradient(180deg,#6FDEB4,#3E8B6D);color:#04140E;
-  box-shadow:0 10px 30px -12px rgba(62,139,109,.85),inset 0 1px 0 rgba(255,255,255,.5)}
-.btn-primary:hover{transform:translateY(-2px);
-  box-shadow:0 18px 40px -14px rgba(62,139,109,.95),inset 0 1px 0 rgba(255,255,255,.6)}
-.btn-ghost{background:var(--glass-2);border-color:var(--line);color:var(--fg);
-  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.btn-ghost:hover{transform:translateY(-2px);border-color:var(--line-2)}
-.btn:active{transform:translateY(0) scale(.985);transition-duration:var(--dur-fast-01)}
 
-/* 钥湾卡片用自己图标的蓝做主按钮，和项目页同一套色 */
-.btn-blue{background:linear-gradient(180deg,#7FB4FF,#2E63C8);color:#04101F;
-  box-shadow:0 10px 30px -12px rgba(46,99,200,.9),inset 0 1px 0 rgba(255,255,255,.55)}
-.btn-blue:hover{transform:translateY(-2px);
-  box-shadow:0 18px 40px -14px rgba(46,99,200,.95),inset 0 1px 0 rgba(255,255,255,.65)}
-
-/* ---------- hero ---------- */
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.nav{padding-inline:16px}
+.nav-inner{max-width:1072px}
+.nav-link,.icon-btn,.actions a,.heading a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.icon-btn{width:44px}
 main{flex:1}
-.hero{padding:72px 0 40px}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--brand);font-weight:500;
-  padding:6px 12px;border-radius:999px;border:1px solid var(--line);
-  background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
-}
-.eyebrow s{width:6px;height:6px;border-radius:50%;background:var(--brand);text-decoration:none;
-  box-shadow:0 0 0 4px rgba(95,211,168,.16)}
-h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;letter-spacing:-.028em;
-  margin:22px 0 0;font-weight:600;max-width:20em}
-h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand) 8%,#9EE8CB 42%,var(--violet) 96%);
-  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.lede{margin:18px 0 0;font-size:17px;color:var(--muted);max-width:44em}
-
-/* ---------- projects ---------- */
-.section{padding:24px 0 56px}
-.label{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);
-  margin:0 0 18px;font-weight:500}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;max-width:760px}
-.card{padding:26px;display:flex;flex-direction:column;gap:0}
-.card-head{display:flex;align-items:center;gap:13px}
-.card-head img{width:44px;height:44px;border-radius:13px;flex:0 0 auto}
-.card h3{margin:0;font-size:19px;font-weight:600;letter-spacing:-.01em}
-.card p{margin:14px 0 0;color:var(--muted);font-size:15px;line-height:1.7}
-.meta{margin:16px 0 0;font-size:13px;color:var(--faint);letter-spacing:.01em}
-.card-actions{margin-top:auto;padding-top:22px;display:flex;gap:10px;flex-wrap:wrap}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line);padding:26px 0 40px;margin-top:auto}
-.foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--faint)}
-.foot a{color:var(--muted);text-decoration:none;transition:color var(--dur-fast-02) var(--ease-standard)}
-.foot a:hover{color:var(--fg)}
-.foot .copy{margin-left:auto}
-
-@media (max-width:760px){
-  .hero{padding:48px 0 28px}
-  .grid{grid-template-columns:1fr}
-  .nav-link{display:none}
-  .brand{font-size:14.5px}
+.hero{padding:54px 0 44px}
+h1{font-size:clamp(30px,5vw,60px);letter-spacing:-.04em;line-height:1.25;margin:0}
+h1 span{color:var(--brand)}
+.hero p{color:var(--muted);font-size:17px;margin:14px 0 0}
+.heading,.actions,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h2,h3{margin:0;font-size:20px}
+.heading{margin-bottom:14px}
+.heading a,.foot,.actions{font-size:14px;color:var(--muted)}
+a{text-decoration:none}
+a:hover{color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:44px}
+.card{display:flex;flex-direction:column;padding:24px 28px}
+.card header{display:flex;align-items:center;gap:15px}
+.card img{width:54px;height:54px;border-radius:14px}
+.card small{font-size:13px;color:var(--muted)}
+.card p{font-size:15px;color:var(--muted);margin:16px 0 20px;line-height:1.8}
+.actions{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.actions a:first-child{color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,transparent);padding:0 17px;border-radius:12px;font-weight:600}
+.actions a:first-child:hover{background:color-mix(in srgb,var(--brand) 20%,transparent)}
+footer{border-top:1px solid var(--line);padding:22px 0 30px}
+@media(max-width:760px){
+  .grid{grid-template-columns:1fr;gap:14px}
+  .wrap{padding:0 16px}
+  .hero{padding:32px 0 24px}
+  .hero p{font-size:15px}
+  .card{padding:20px}
+  .nav{padding:6px}
+  .nav-inner{padding:6px 8px}
+  .nav-link{padding-inline:4px}
+  h3{font-size:18px}
+  .card header{gap:12px}
+  .card img{width:46px;height:46px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
@@ -218,11 +188,11 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;margin-top:auto}
 <nav class="nav">
   <div class="nav-inner">
     <a class="brand" href="/">
-      <img src="data:image/png;base64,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" alt="">
+      <img src="assets/avatar.jpg" alt="">
       sonder123i
     </a>
     <div class="nav-right">
-      <a class="nav-link" href="https://github.com/sonder123i">GitHub</a>
+      <a class="nav-link" href="https://github.com/sonder123i">GitHub ↗</a>
       <button class="icon-btn" id="theme" type="button" aria-label="切换深浅色">
         <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.4A8.5 8.5 0 1 1 9.6 3.5a6.9 6.9 0 0 0 10.9 10.9z"/></svg>
@@ -231,51 +201,73 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;margin-top:auto}
   </div>
 </nav>
 
-<main>
+<main class="wrap">
   <header class="hero">
-    <div class="wrap">
-      <span class="eyebrow"><s></s>Public work</span>
-      <h1>在维护的公开项目，<em>两个</em>。</h1>
-      <p class="lede">Android 上的教务客户端，和 Windows 上的本地小工具。这里只做入口，功能、截图和下载都在各自的项目页里。</p>
-    </div>
+    <h1>你好，我是 <span>sonder123i</span></h1>
+    <p>我在 Android 和 Windows 上做实用工具，从整理下载任务到查课表、选课。</p>
   </header>
-
-  <section class="section">
-    <div class="wrap">
-      <p class="label">在维护</p>
-      <div class="grid">
-        <article class="card glass">
-          <div class="card-head">
-            <img src="assets/icon-96.png" alt="卡皮巴拉教务助手图标">
+  <section aria-labelledby="projects">
+    <div class="heading">
+      <h2 id="projects">代表项目</h2>
+      <a href="https://github.com/sonder123i?tab=repositories">全部仓库 ↗</a>
+    </div>
+    <div class="grid">
+      <article class="card glass">
+        <header>
+          <img src="assets/luma-downloader.png" alt="">
+          <div>
+            <h3>微光下载器 Luma</h3>
+            <small>Windows · Android</small>
+          </div>
+        </header>
+        <p>粘贴链接，预览后再加入下载队列。电脑上能批量管理任务，手机上可以直接从分享菜单发起下载。</p>
+        <div class="actions">
+          <a href="https://github.com/sonder123i/luma-downloader/releases" aria-label="微光下载器 Luma · 查看版本">查看版本 →</a>
+          <a href="https://github.com/sonder123i/luma-downloader" aria-label="微光下载器 Luma · 源码">源码 ↗</a>
+        </div>
+      </article>
+      <article class="card glass">
+        <header>
+          <img src="assets/CloudTrace.png" alt="">
+          <div>
+            <h3>云迹 CloudTrace</h3>
+            <small>Android · Kotlin</small>
+          </div>
+        </header>
+        <p>在地图上选点模拟定位，或沿设定的路线自动巡航。想临时换个方向，也可以用悬浮摇杆控制。</p>
+        <div class="actions">
+          <a href="https://sonder123i.github.io/CloudTrace/" aria-label="云迹 CloudTrace · 项目主页">项目主页 →</a>
+          <a href="https://github.com/sonder123i/CloudTrace" aria-label="云迹 CloudTrace · 源码">源码 ↗</a>
+        </div>
+      </article>
+      <article class="card glass">
+        <header>
+          <img src="assets/icon-96.png" alt="">
+          <div>
             <h3>卡皮巴拉教务助手</h3>
+            <small>Android · Kotlin · GPL-3.0</small>
           </div>
-          <p>选课抢课、课表成绩，都在一个 App 里。</p>
-          <p class="meta">Kotlin · Android · GPL-3.0</p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="https://sonder123i.github.io/capybara-course-helper/#install">
-              下载与详情
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/sonder123i/capybara-course-helper">源码</a>
-          </div>
-        </article>
-
-        <article class="card glass">
-          <div class="card-head">
-            <img src="keyhaven/assets/icon-96.png" alt="钥湾 Keyhaven 图标">
+        </header>
+        <p>在手机上选课、抢课，随时查看课表和成绩。基于 zhengfang-apk 开发。</p>
+        <div class="actions">
+          <a href="https://sonder123i.github.io/capybara-course-helper/#install" aria-label="卡皮巴拉教务助手 · 下载与详情">下载与详情 →</a>
+          <a href="https://github.com/sonder123i/capybara-course-helper" aria-label="卡皮巴拉教务助手 · 源码">源码 ↗</a>
+        </div>
+      </article>
+      <article class="card glass">
+        <header>
+          <img src="assets/keyhaven.png" alt="">
+          <div>
             <h3>钥湾 Keyhaven</h3>
+            <small>Windows · C# · MIT</small>
           </div>
-          <p>把 Claude Code 指向本机的 AI 代理网关。真 Key 只留本机，发出去的只是可吊销的代理密钥。</p>
-          <p class="meta">C# · Windows · MIT</p>
-          <div class="card-actions">
-            <a class="btn btn-blue" href="https://sonder123i.github.io/keyhaven/#install">
-              下载与详情
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/sonder123i/keyhaven">源码</a>
-          </div>
-        </article>
-      </div>
+        </header>
+        <p>为 Claude Code 等客户端提供本地 AI 网关。上游密钥保存在电脑上，分给客户端的代理密钥可以随时撤销。</p>
+        <div class="actions">
+          <a href="https://sonder123i.github.io/keyhaven/#install" aria-label="钥湾 Keyhaven · 下载与详情">下载与详情 →</a>
+          <a href="https://github.com/sonder123i/keyhaven" aria-label="钥湾 Keyhaven · 源码">源码 ↗</a>
+        </div>
+      </article>
     </div>
   </section>
 </main>
